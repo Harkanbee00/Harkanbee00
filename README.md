@@ -31,6 +31,8 @@ Completed structured career tracks requiring timed coding assessments and end-to
   *Focus:* Supervised & unsupervised learning, tree-based ensembles, hyperparameter tuning, cross-validation pipelines, and exploratory data analysis.
 * **Associate Data Scientist in Python** — [Track Curriculum](https://www.datacamp.com/tracks/associate-data-scientist-in-python) 
   *Focus:* Data manipulation with `pandas` and `NumPy`, statistical inference, missing-data imputation, and leakage-free `scikit-learn` workflows.
+* **Data Analyst with Python** — [Track Curriculum](https://www.datacamp.com/tracks/data-analyst-with-python) 
+  *Focus:* Exploratory data analysis, data cleaning, hypothesis testing, and statistical visualization with `pandas`, `NumPy`, `Matplotlib`, and `Seaborn`.
 * **Associate Data Analyst in SQL** — [Track Curriculum](https://www.datacamp.com/tracks/associate-data-analyst-in-sql)
   *Focus:* Relational database querying in PostgreSQL, multi-table joins, subqueries, window functions, and structured data aggregation.
 
