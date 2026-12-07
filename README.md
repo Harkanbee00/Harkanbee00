@@ -1,16 +1,42 @@
-## Hi there 👋
+### Sidiq Abdulkadir Akanbi
+**First-Class Statistics Graduate (ABU Zaria) | Applied Machine Learning & Public Health Data Science**  
+📍 Kaduna State, Nigeria | 📧 sidiqabdulkadir05@gmail.com | 🔗 [LinkedIn](https://www.linkedin.com/in/sidiqabdulkadirakanbi)
 
-<!--
-**Harkanbee00/Harkanbee00** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work at the intersection of statistical modelling, machine learning under class imbalance, and primary health care data systems in Nigeria. My research focuses on how predictive models behave when data are scarce, noisy, or unevenly collected, and how threshold calibration and explainability make analytical tools reliable for frontline decision-makers.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Research & Applied Prototypes
+
+* **Credit Card Fraud Detection Under Extreme Class Imbalance (Published Final-Year Study)**  
+  Benchmarked XGBoost, Random Forest, and Support Vector Machines across 284,807 transactions (0.17% positive fraud rate) using SMOTE and class weighting, evaluating classifiers via precision-recall curves rather than raw accuracy (Random Forest achieved 0.99 PR-AUC).  
+  *Publication:* Akanbi, S. A., & Zakari, Y. (2026). *Journal of Statistical Sciences and Data Analytics*, Vol. 1 (December 2026).
+
+* **Breast Cancer Risk Classifier (Threshold Calibration Prototype)**  
+  Built an end-to-end Scikit-Learn pipeline and Streamlit interface on the Wisconsin Diagnostic Breast Cancer dataset, calibrating decision thresholds to **95% recall at 20% specificity** on a 114-case held-out test set to minimise false-negative errors.
+
+* **Chest X-Ray Disease Classifier & Grad-CAM Error Analysis**  
+  Trained a MobileNetV2 convolutional neural network to classify chest radiographs (Normal, Lung Opacity, Viral Pneumonia) and applied Grad-CAM saliency mapping to diagnose how scan border and contrast artefacts drove false-positive predictions.
+
+* **Primary Health Care Financing & Health Systems Analytics (HSDF, Kaduna State)**  
+  Analysed facility-level financial data across 255 Primary Health Care facilities in 23 Local Government Areas and evaluated Public Financial Management training assessments (mean score rise from 23.2% to 74%). Co-author of three abstracts submitted to the 2027 World Congress on Health Economics (IHEA).
+
+---
+
+### DataCamp Career Tracks & Applied Projects
+
+Completed structured career tracks requiring timed coding assessments and end-to-end practical projects:
+
+* **Data Scientist in Python** — [Track Curriculum](https://www.datacamp.com/tracks/data-scientist-in-python)
+  *Focus:* Supervised & unsupervised learning, tree-based ensembles, hyperparameter tuning, cross-validation pipelines, and exploratory data analysis.
+* **Associate Data Scientist in Python** — [Track Curriculum](https://www.datacamp.com/tracks/associate-data-scientist-in-python) 
+  *Focus:* Data manipulation with `pandas` and `NumPy`, statistical inference, missing-data imputation, and leakage-free `scikit-learn` workflows.
+* **Associate Data Analyst in SQL** — [Track Curriculum](https://www.datacamp.com/tracks/associate-data-analyst-in-sql)
+  *Focus:* Relational database querying in PostgreSQL, multi-table joins, subqueries, window functions, and structured data aggregation.
+
+---
+
+### Technical Stack
+* **Languages & Version Control:** Python (`pandas`, `NumPy`, `scikit-learn`, `TensorFlow`, `PyTorch`), R (`tidyverse`, `ggplot2`, `lme4`), SQL (`PostgreSQL`), Git/GitHub
+* **Methods:** Probability Calibration, Uncertainty Estimation, Precision-Recall Optimisation, Linear Mixed-Effects Models, ANOVA, Time Series (`ARIMA`)
+* **Data Systems & BI:** Open Data Kit (`XLSForm`, ODK Central Administration), Power BI (`DAX`), Excel (`Power Query`, `Power Pivot`), Streamlit
