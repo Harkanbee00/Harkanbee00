@@ -20,9 +20,9 @@ I work at the intersection of **statistical modelling, machine learning under cl
 | :--- | :--- | :--- | :--- |
 | **Credit Card Fraud Detection** | XGBoost, Random Forest, SVM, SMOTE, Class Weighting (`284,807` txns, `0.17%` fraud) | **0.99 PR-AUC** (Random Forest); published in *JSSDA* Vol. 1 (Dec 2026) | [Notebook](https://github.com/Harkanbee00/My-Python-Projects/blob/main/Credit_Card_Fraud_Detection.ipynb) |
 | **Breast Cancer Risk Classifier** | Leakage-free `scikit-learn` pipeline, Threshold Calibration, Streamlit (`114` test cases) | Calibrated to **95% recall at 20% specificity** to minimise false negatives | [Live App](https://breast-cancer-diagnostic-tool-awibi.streamlit.app/) · [Notebook](https://github.com/Harkanbee00/My-Python-Projects/blob/main/Copy_of_Breast_Cancer_Classifiation_Model.ipynb) |
-| **Chest X-Ray / Lung Classifier** | MobileNetV2 CNN, Grad-CAM Saliency Mapping (Normal, Lung Opacity, Viral Pneumonia) | Diagnosed scan border & contrast artefacts driving false positives | [Live App](https://cv-lung-disease.streamlit.app/) |
+| **Chest X-Ray / Lung Classifier** | MobileNetV2 CNN, Grad-CAM Saliency Mapping (Normal, Lung Opacity, Viral Pneumonia) | Diagnosed scan border & contrast artefacts driving false positives | [Live App](https://cv-lung-disease.streamlit.app/) · [Repository](PASTE_LUNG_REPO_URL) |
 | **PHC Health Financing Analytics** | Regression Modelling, Power BI (`DAX`), Excel (`Power Query`), ODK Central | **255 PHC facilities** across **23 LGAs**; PFM scores **23.2% → 74%**; 3 IHEA 2027 abstracts | *Applied Health Systems* |
-| **Multi-State Financial KPI Dashboard** | Excel Form Controls, Power Pivot, Variance & Time-Series Analysis (`25,638` rows) | Interactive 6-year executive dashboard across 7 US states + 10-page report | *BI & Reporting* |
+| **Multi-State Financial KPI Dashboard** | Excel Form Controls, Power Pivot, Variance & Time-Series Analysis (`25,638` rows) | Interactive 6-year executive dashboard across 7 US states + 10-page report | [Repository](https://github.com/Harkanbee00/My-Excel) |
 
 ---
 
@@ -35,13 +35,13 @@ I work at the intersection of **statistical modelling, machine learning under cl
 * **Breast Cancer Risk Classifier (Threshold Calibration Prototype)** — [Live Streamlit App](https://breast-cancer-diagnostic-tool-awibi.streamlit.app/) · [View Notebook](https://github.com/Harkanbee00/My-Python-Projects/blob/main/Copy_of_Breast_Cancer_Classifiation_Model.ipynb)  
   Built an end-to-end, leakage-free `scikit-learn` pipeline and interactive Streamlit diagnostic interface on the Wisconsin Diagnostic Breast Cancer dataset, calibrating decision thresholds to **95% recall at 20% specificity** on a 114-case held-out test set to prioritise malignant case detection.
 
-* **Chest X-Ray / Lung Disease Classifier & Grad-CAM Error Analysis** — [Live Streamlit App](https://cv-lung-disease.streamlit.app/)  
-  Trained a MobileNetV2 convolutional neural network to classify chest radiographs (Normal, Lung Opacity, Viral Pneumonia) and applied Grad-CAM saliency mapping to audit model attention and diagnose how scan border and contrast artefacts drove false-positive predictions. *(Dedicated code repository currently being structured.)*
+* **Chest X-Ray / Lung Disease Classifier & Grad-CAM Error Analysis** — [Live Streamlit App](https://cv-lung-disease.streamlit.app/) · [View Repository](PASTE_LUNG_REPO_URL)  
+  Trained a MobileNetV2 convolutional neural network to classify chest radiographs (Normal, Lung Opacity, Viral Pneumonia) and applied Grad-CAM saliency mapping to audit model attention and diagnose how scan border and contrast artefacts drove false-positive predictions.
 
 * **Primary Health Care Financing & Health Systems Analytics (HSDF, Kaduna State)**  
   Analysed facility-level financial and operational data across **255 Primary Health Care facilities in 23 Local Government Areas** and evaluated Public Financial Management (PFM) training assessments (mean score rise from **23.2% to 74%**). Co-author of three abstracts submitted to the **2027 World Congress on Health Economics (IHEA)**.
 
-* **Multi-State Financial KPI Dashboard & Analytical Report**  
+* **Multi-State Financial KPI Dashboard & Analytical Report** — [View Repository](https://github.com/Harkanbee00/My-Excel)  
   Designed an interactive Microsoft Excel KPI dashboard analysing **25,638 rows** across six years and seven US states using Form Controls, Power Pivot, and dynamic variance metrics, paired with a 10-page executive analytical report.
 
 ---
