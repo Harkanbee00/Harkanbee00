@@ -2,6 +2,14 @@
 **First-Class Statistics Graduate (ABU Zaria) | Applied Machine Learning & Public Health Data Science**  
 📍 Kaduna State, Nigeria | 📧 sidiqabdulkadir05@gmail.com | 🔗 [LinkedIn](https://www.linkedin.com/in/sidiqabdulkadirakanbi)
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
+
 I work at the intersection of statistical modelling, machine learning under class imbalance, and primary health care data systems in Nigeria. My research focuses on how predictive models behave when data are scarce, noisy, or unevenly collected, and how threshold calibration and explainability make analytical tools reliable for frontline decision-makers.
 
 ---
